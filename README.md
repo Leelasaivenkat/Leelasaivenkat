@@ -1,44 +1,57 @@
-![Leela Sai Venkat – Data Analytics, HR Operations, Applied AI](assets/portfolio-banner.svg)
+# Leela Sai Venkat Vamupalli
 
-I work at the intersection of **data analytics and HR operations**. My background includes workforce reporting, HR system workflows, data validation, stakeholder requirements, and business intelligence. I have an MBA in Business Analytics (HR & Finance) and I am developing practical skills in generative AI through hands-on projects.
+**Data Analyst | HR Operations & HRIS | Applied AI**  
+[LinkedIn](https://www.linkedin.com/in/sai-venkat-data-analyst-ai) · Hyderabad, India · Open to international remote, relocation and contract roles
 
-## Featured portfolio projects
+I use SQL, Python and business intelligence to reconcile operational data, explain bottlenecks and build evidence-first workflows. My background spans HR analytics at Trigent Software and business reporting at AppSpace Innovation. **MBA in HR and Finance.** I am developing practical entry-level GenAI implementation skills.
 
-| Workforce Movement & Retention | Margin Atlas: Retail Sales & Profitability |
-| :--- | :--- |
-| [![Workforce analytics preview](assets/workforce-preview.png)](https://github.com/Leelasaivenkat/people-analytics) | [![Sales and margin analytics preview](assets/sales-preview.png)](https://github.com/Leelasaivenkat/sales-insights) |
-| **HR analytics:** SQL and Python; 1,108 synthetic employment records, reconciled headcount and 8 verified tests. | **Business intelligence:** 2,720 simulated orders, sales and margin KPIs, seven automated reconciliation checks. |
-| [Explore project →](https://github.com/Leelasaivenkat/people-analytics) | [Explore project →](https://github.com/Leelasaivenkat/sales-insights) |
+## Three flagship projects
 
-### PolicyCrash · Decision Safety Lab
+### 01 · [PeopleOps Sentinel](https://github.com/Leelasaivenkat/peopleops-sentinel) — HR operations and HRIS
 
-[![PolicyCrash synthetic stress-test results](assets/policycrash-preview.svg)](https://github.com/Leelasaivenkat/policycrash)
+**Can payroll reviewers detect exceptions before approval, without losing the audit trail?**
 
-An offline policy crash-test prototype uses matched synthetic employee cases, six design-invariant checks and independent rule repairs to uncover contradictions before launch. The default demo evaluates 1,000 cases and compares a flawed rulebook with a repaired benchmark; all results are reproducible. [Explore project and download the working HTML app →](https://github.com/Leelasaivenkat/policycrash)
+[![PeopleOps Sentinel computed reconciliation overview](assets/peopleops-preview.png)](https://github.com/Leelasaivenkat/peopleops-sentinel)
 
-### Policy Desk · Grounded policy question answering
+A runnable five-file reconciliation and maker-checker workflow. A fictional population of 5,000 produces 122 controlled exceptions. Inspect a ₹65,000 payroll line for a former employee, propose a reviewed correction, obtain a separate simulated reviewer approval, and export evidence with the originals preserved. **28 automated tests** and a real local HTTP walkthrough verified.
 
-[![Policy Desk architecture diagram](assets/policy-architecture.svg)](https://github.com/Leelasaivenkat/grounded-policy-assistant)
+Python · FastAPI · SQLite · Excel/CSV · effective-dated HR records · data quality · audit control
 
-A local, offline-first policy assistant with citable excerpts, insufficient-evidence handling, explicit model-integration boundaries and 17 automated tests. The optional external LLM integration is documented but not live-tested. [Explore project →](https://github.com/Leelasaivenkat/grounded-policy-assistant)
+[Explore source, setup and demonstration →](https://github.com/Leelasaivenkat/peopleops-sentinel)
 
-These are new portfolio demonstrations using synthetic data and AI-assisted development, not confidential employer work. Each repository includes implementation, operating instructions, reproducible results and tests. The sales and workforce dashboards run in a browser; they are not native Power BI files.
+### 02 · [Pulse360](https://github.com/Leelasaivenkat/pulse360-business-intelligence) — data and business analytics
 
-## Skills and focus areas
+**Why did bookings and revenue fall even as visits grew 42.9%?**
 
-- **Analytics:** SQL, Python (Pandas), Excel, Power BI, Tableau, data validation, KPI reporting, requirements and UAT.
-- **HR Operations:** Employee lifecycle workflows, HRIS/ATS, onboarding, attendance and payroll inputs, workforce reporting.
-- **Applied AI:** LLM foundations, AI-assisted workflows, retrieval, testing and evaluation. Currently developing entry-level GenAI implementation skills.
+[![Pulse360 computed executive summary](assets/pulse360-preview.png)](https://github.com/Leelasaivenkat/pulse360-business-intelligence)
 
-## Background
+A reproducible booking funnel from 139,776 synthetic events. SQL and an independent Python reducer agree across 576 analytical cells; acceptance declines from 84.4% to 58.3%, making it the key bottleneck. Explore five offline dashboards, change the capacity assumption, and export KPIs. **23 Python tests and 2,500 filtered dashboard rendering combinations** passed. Power BI-ready data, 30+ DAX measures and model reconstruction guide included; native Power BI Desktop validation remains pending.
 
-| Experience | Focus |
-| --- | --- |
-| AppSpace Innovation | Data analysis, recurring reporting and business requirements |
-| Trigent Software | HR analytics, HR operations and employee data |
+SQL · Python · star schema · Power Query · DAX · cohort analysis · capacity scenario
 
-**Education:** MBA in Business Analytics (HR & Finance), GEMS B School.
+[Explore source and download the offline dashboard →](https://github.com/Leelasaivenkat/pulse360-business-intelligence)
 
-## Connect
+### 03 · [ResolveIQ](https://github.com/Leelasaivenkat/resolveiq-ai-agent) — applied AI
 
-[LinkedIn](https://www.linkedin.com/in/sai-venkat-data-analyst-ai) · Open to international remote work, relocation and contract opportunities in analytics, HR operations and entry-level AI.
+**Can a multilingual support agent recommend a next step without inventing payment evidence?**
+
+[![ResolveIQ computed comparison of successful and pending payment evidence](assets/resolveiq-preview.svg)](https://github.com/Leelasaivenkat/resolveiq-ai-agent)
+
+Investigate a mixed Telugu/English payment complaint, verify customer-scoped order and transaction records, cite the relevant policy, and request human review. Changing a fictional second payment from successful to pending withdraws the duplicate conclusion. The deterministic offline workflow achieved **294/299 (98.33%) correct decisions on a fixed synthetic benchmark**, zero unsupported structured claim checks, and 57 passing tests. An optional local LLM adviser has mock tests but has not been live-model validated.
+
+Python · FastAPI · read-only tool calls · policy grounding · structured evidence · workflow evaluation · human review
+
+[Explore source, benchmark and demonstration →](https://github.com/Leelasaivenkat/resolveiq-ai-agent)
+
+## Additional projects
+
+- [Workforce Movement and Retention](https://github.com/Leelasaivenkat/people-analytics) — workforce movement, turnover and analytic dashboards.
+- [Margin Atlas](https://github.com/Leelasaivenkat/sales-insights) — retail sales, returns and contribution margin.
+- [PolicyCrash](https://github.com/Leelasaivenkat/policycrash) — matched policy scenario testing and counterfactual repairs.
+- [Policy Desk](https://github.com/Leelasaivenkat/grounded-policy-assistant) — offline policy retrieval with citations and abstention.
+
+## Technical focus
+
+SQL · Python · Excel · Power BI · Tableau · HRIS/ATS · data validation · requirements and UAT · applied AI fundamentals
+
+The projects are newly developed **AI-assisted portfolio demonstrations using fictional records**, not historical employer projects or evidence of commercial outcomes. Each repository includes reproducible instructions, tests, limitations and an interview guide. The previews above are computed from the underlying data, not browser screenshots. No real payroll, payment or customer system is connected.
