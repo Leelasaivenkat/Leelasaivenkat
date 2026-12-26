@@ -37,4 +37,8 @@ Investigate multilingual payment complaints using scoped evidence, policy citati
 | [PolicyCrash](https://github.com/Leelasaivenkat/policycrash) | Do HR policy changes create inconsistent decisions? |
 | [Policy Desk](https://github.com/Leelasaivenkat/grounded-policy-assistant) | Can policy answers cite evidence and safely abstain? |
 
+## Daily project series
+
+- **27 Dec 2026 — [DriftGate](https://github.com/Leelasaivenkat/driftgate):** guard recurring CSV exports against schema breaks, duplicate keys and silent KPI drift; local-first CLI and [interactive demo](https://leelasaivenkat.github.io/driftgate/). Tested with 50 automated checks and 30 separate synthetic reference cases.
+
 **Portfolio provenance:** Newly developed, AI-assisted case studies using fictional records, not prior employer projects or claims of commercial outcomes. Repositories document reproducible tests, design decisions and limitations. Native Power BI project metadata is validated; Windows Desktop refresh and PBIX save remain unverified. ResolveIQ's regression set is synthetic, not independent human-language validation.
