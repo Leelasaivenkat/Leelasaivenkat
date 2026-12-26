@@ -11,37 +11,37 @@ I use SQL, Python and business intelligence to reconcile operational data, expla
 
 **Can payroll reviewers detect exceptions before approval, without losing the audit trail?**
 
-[![PeopleOps Sentinel computed reconciliation overview](assets/peopleops-preview.png)](https://github.com/Leelasaivenkat/peopleops-sentinel)
+**[Try the live guest walkthrough →](https://leelasaivenkat.github.io/peopleops-sentinel/guest-demo.html)** · [Source and installation](https://github.com/Leelasaivenkat/peopleops-sentinel)
 
-A runnable five-file reconciliation and maker-checker workflow. A fictional population of 5,000 produces 122 controlled exceptions. Inspect a ₹65,000 payroll line for a former employee, propose a reviewed correction, obtain a separate simulated reviewer approval, and export evidence with the originals preserved. **28 automated tests** and a real local HTTP walkthrough verified.
+[![PeopleOps Sentinel computed reconciliation overview](assets/peopleops-preview.png)](https://leelasaivenkat.github.io/peopleops-sentinel/guest-demo.html)
+
+A runnable five-file reconciliation and maker-checker workflow. A fictional population of 5,000 produces 122 controlled exceptions. Inspect a ₹65,000 payroll line for a former employee, propose a reviewed correction, obtain separate simulated reviewer approval, and export evidence with the originals preserved. **28 Python tests** passed. The public guest walkthrough was verified: proposal retains 122 flags; independent approval closes one and records the change.
 
 Python · FastAPI · SQLite · Excel/CSV · effective-dated HR records · data quality · audit control
-
-[Explore source, setup and demonstration →](https://github.com/Leelasaivenkat/peopleops-sentinel)
 
 ### 02 · [Pulse360](https://github.com/Leelasaivenkat/pulse360-business-intelligence) — data and business analytics
 
 **Why did bookings and revenue fall even as visits grew 42.9%?**
 
-[![Pulse360 computed executive summary](assets/pulse360-preview.png)](https://github.com/Leelasaivenkat/pulse360-business-intelligence)
+**[Open the live dashboard →](https://leelasaivenkat.github.io/pulse360-business-intelligence/)** · [Source and native Power BI project](https://github.com/Leelasaivenkat/pulse360-business-intelligence/tree/main/powerbi)
 
-A reproducible booking funnel from 139,776 synthetic events. SQL and an independent Python reducer agree across 576 analytical cells; acceptance declines from 84.4% to 58.3%, making it the key bottleneck. Explore five offline dashboards, change the capacity assumption, and export KPIs. **23 Python tests and 2,500 filtered dashboard rendering combinations** passed. Power BI-ready data, 30+ DAX measures and model reconstruction guide included; native Power BI Desktop validation remains pending.
+[![Pulse360 computed executive summary](assets/pulse360-preview.png)](https://leelasaivenkat.github.io/pulse360-business-intelligence/)
+
+A reproducible booking funnel from 139,776 synthetic events. SQL and an independent Python reducer agree across 576 analytical cells; acceptance declines from 84.4% to 58.3%, making it the key bottleneck. Explore five dashboard pages, capacity sensitivity and CSV export. **23 Python tests and 2,500 filtered dashboard rendering combinations** passed. Native Power BI project includes five report pages, 65 DAX measures and embedded data. Microsoft authoring and model metadata validation passed; Windows Power BI Desktop refresh and PBIX save remain unverified.
 
 SQL · Python · star schema · Power Query · DAX · cohort analysis · capacity scenario
-
-[Explore source and download the offline dashboard →](https://github.com/Leelasaivenkat/pulse360-business-intelligence)
 
 ### 03 · [ResolveIQ](https://github.com/Leelasaivenkat/resolveiq-ai-agent) — applied AI
 
 **Can a multilingual support agent recommend a next step without inventing payment evidence?**
 
-[![ResolveIQ computed comparison of successful and pending payment evidence](assets/resolveiq-preview.svg)](https://github.com/Leelasaivenkat/resolveiq-ai-agent)
+**[Try the live guest evidence desk →](https://leelasaivenkat.github.io/resolveiq-ai-agent/guest-demo.html)** · [Source and evaluation](https://github.com/Leelasaivenkat/resolveiq-ai-agent)
 
-Investigate a mixed Telugu/English payment complaint, verify customer-scoped order and transaction records, cite the relevant policy, and request human review. Changing a fictional second payment from successful to pending withdraws the duplicate conclusion. The deterministic offline workflow achieved **294/299 (98.33%) correct decisions on a fixed synthetic benchmark**, zero unsupported structured claim checks, and 57 passing tests. An optional local LLM adviser has mock tests but has not been live-model validated.
+[![ResolveIQ computed comparison of successful and pending payment evidence](assets/resolveiq-preview.svg)](https://leelasaivenkat.github.io/resolveiq-ai-agent/guest-demo.html)
+
+Investigate a mixed Telugu/English payment complaint, verify customer-scoped order and transaction records, cite the relevant policy, and request human review. Changing a fictional second payment from successful to pending withdraws the duplicate conclusion and clears stale approval. The deterministic offline workflow achieved **294/299 (98.33%) correct decisions on a fixed synthetic benchmark**, zero unsupported structured claim checks, and 62 passing Python tests. Two real local Qwen2.5 model evaluation runs showed limited intent/language accuracy; the evidence gate preserved all 24 expected decisions. The guest demo is a fixed simulation, not a live LLM.
 
 Python · FastAPI · read-only tool calls · policy grounding · structured evidence · workflow evaluation · human review
-
-[Explore source, benchmark and demonstration →](https://github.com/Leelasaivenkat/resolveiq-ai-agent)
 
 ## Additional projects
 
@@ -54,4 +54,4 @@ Python · FastAPI · read-only tool calls · policy grounding · structured evid
 
 SQL · Python · Excel · Power BI · Tableau · HRIS/ATS · data validation · requirements and UAT · applied AI fundamentals
 
-The projects are newly developed **AI-assisted portfolio demonstrations using fictional records**, not historical employer projects or evidence of commercial outcomes. Each repository includes reproducible instructions, tests, limitations and an interview guide. The previews above are computed from the underlying data, not browser screenshots. No real payroll, payment or customer system is connected.
+The projects are newly developed **AI-assisted portfolio demonstrations using fictional records**, not historical employer projects or evidence of commercial outcomes. Each repository includes reproducible instructions, tests, limitations and an interview guide. The previews above are computed from the underlying data. No real payroll, payment or customer system is connected.
