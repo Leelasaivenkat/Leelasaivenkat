@@ -10,6 +10,12 @@ I work at the intersection of **data analytics and HR operations**. My backgroun
 | **HR analytics:** SQL and Python; 1,108 synthetic employment records, reconciled headcount and 8 verified tests. | **Business intelligence:** 2,720 simulated orders, sales and margin KPIs, seven automated reconciliation checks. |
 | [Explore project →](https://github.com/Leelasaivenkat/people-analytics) | [Explore project →](https://github.com/Leelasaivenkat/sales-insights) |
 
+### PolicyCrash · Decision Safety Lab
+
+[![PolicyCrash synthetic stress-test results](assets/policycrash-preview.svg)](https://github.com/Leelasaivenkat/policycrash)
+
+An offline policy crash-test prototype uses matched synthetic employee cases, six design-invariant checks and independent rule repairs to uncover contradictions before launch. The default demo evaluates 1,000 cases and compares a flawed rulebook with a repaired benchmark; all results are reproducible. [Explore project and download the working HTML app →](https://github.com/Leelasaivenkat/policycrash)
+
 ### Policy Desk · Grounded policy question answering
 
 [![Policy Desk architecture diagram](assets/policy-architecture.svg)](https://github.com/Leelasaivenkat/grounded-policy-assistant)
