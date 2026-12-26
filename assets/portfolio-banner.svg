@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 240" role="img" aria-labelledby="title desc">
+  <title id="title">Leela Sai Venkat | Analytics and HR Operations</title>
+  <desc id="desc">A dark navy portfolio banner with a teal chart motif and the areas data analytics, HR systems and applied AI.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#102b40"/><stop offset="1" stop-color="#0b1929"/></linearGradient>
+    <linearGradient id="bars" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1f6b74"/><stop offset="1" stop-color="#60d0bf"/></linearGradient>
+  </defs>
+  <rect width="1120" height="240" rx="14" fill="url(#bg)"/>
+  <path d="M0 236H1120" stroke="#60d0bf" stroke-width="7"/>
+  <g opacity=".24" fill="none" stroke="#6a94a9" stroke-width="1"><path d="M758 50H1084M758 90H1084M758 130H1084M758 170H1084M780 34V199M840 34V199M900 34V199M960 34V199M1020 34V199M1080 34V199"/></g>
+  <g fill="url(#bars)" opacity=".8"><rect x="790" y="145" width="38" height="49" rx="3"/><rect x="850" y="122" width="38" height="72" rx="3"/><rect x="910" y="131" width="38" height="63" rx="3"/><rect x="970" y="83" width="38" height="111" rx="3"/><rect x="1030" y="50" width="38" height="144" rx="3"/></g>
+  <path d="M809 142L869 114L929 124L989 75L1049 42" fill="none" stroke="#b2f5df" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#b2f5df"><circle cx="809" cy="142" r="4"/><circle cx="869" cy="114" r="4"/><circle cx="929" cy="124" r="4"/><circle cx="989" cy="75" r="4"/><circle cx="1049" cy="42" r="4"/></g>
+  <text x="47" y="50" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#60d0bf">PORTFOLIO · BUSINESS ANALYTICS</text>
+  <text x="44" y="112" font-family="Arial,Helvetica,sans-serif" font-size="40" font-weight="700" fill="#f7fbff">Leela Sai Venkat</text>
+  <text x="47" y="153" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#c5dce7">Data analytics · HR operations · Applied AI</text>
+  <text x="47" y="191" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#94b3c4">SQL  /  Python  /  BI  /  People analytics  /  GenAI foundations</text>
+</svg>
