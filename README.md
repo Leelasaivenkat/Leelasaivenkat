@@ -12,9 +12,9 @@ I use SQL, Python and business intelligence to reconcile operational data, diagn
 
 ### [PeopleOps Sentinel](https://github.com/Leelasaivenkat/peopleops-sentinel) — workforce controls
 
-Reconcile payroll and headcount before approval: 5,000 fictional employees, 122 identified exceptions and independent reviewer control. **[Try the guest demo](https://leelasaivenkat.github.io/peopleops-sentinel/guest-demo.html)** · [Source](https://github.com/Leelasaivenkat/peopleops-sentinel)
+Reconcile payroll and headcount before approval: 5,000 fictional employees, 122 identified exceptions and four selectable reviewer scenarios. **[Try the guest demo](https://leelasaivenkat.github.io/peopleops-sentinel/guest-demo.html?v=065fb7a)** · [Source](https://github.com/Leelasaivenkat/peopleops-sentinel)
 
-[![PeopleOps Sentinel — computed reconciliation preview](https://raw.githubusercontent.com/Leelasaivenkat/peopleops-sentinel/main/docs/control-preview.svg)](https://leelasaivenkat.github.io/peopleops-sentinel/guest-demo.html)
+[![PeopleOps Sentinel — computed reconciliation preview](https://raw.githubusercontent.com/Leelasaivenkat/peopleops-sentinel/main/docs/control-preview.svg)](https://leelasaivenkat.github.io/peopleops-sentinel/guest-demo.html?v=065fb7a)
 
 ### [Pulse360](https://github.com/Leelasaivenkat/pulse360-business-intelligence) — business analytics
 
