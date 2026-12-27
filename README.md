@@ -1,4 +1,4 @@
-# Leela Sai Venkat Vamupalli
+# Leela Sai Venkat 
 
 **Data Analyst · HR Operations & HRIS · Applied AI**
 
