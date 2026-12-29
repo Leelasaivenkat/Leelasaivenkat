@@ -41,4 +41,8 @@ Investigate multilingual payment complaints using scoped evidence, policy citati
 
 - **27 Dec 2026 — [DriftGate](https://github.com/Leelasaivenkat/driftgate):** guard recurring CSV exports against schema breaks, duplicate keys and silent KPI drift; local-first CLI and [interactive demo](https://leelasaivenkat.github.io/driftgate/). Tested with 50 automated checks and 30 separate synthetic reference cases.
 
+- **28 Dec 2026 — [EnquiryRelay](https://github.com/Leelasaivenkat/enquiryrelay):** local enquiry intake, duplicate prevention, approved reply drafts and follow-up tracking; 36 tests and six hosted OS/Python checks passed. [Walkthrough](https://github.com/Leelasaivenkat/enquiryrelay/blob/main/docs/project-walkthrough.mp4).
+- **29 Dec 2026 — [VendorClose](https://github.com/Leelasaivenkat/vendorclose):** reconcile supplier invoices and partial/refund payments with a review queue; 34 tests and hosted CI passed. [Walkthrough](https://github.com/Leelasaivenkat/vendorclose/blob/main/docs/demo.mp4).
+- **30 Dec 2026 — [SheetSeal](https://github.com/Leelasaivenkat/sheetseal):** offline CSV review and source-bound, literal-text XLSX release; 30 automated tests passed. [Walkthrough](https://github.com/Leelasaivenkat/sheetseal/blob/main/docs/demo.mp4).
+
 **Portfolio provenance:** Newly developed, AI-assisted case studies using fictional records, not prior employer projects or claims of commercial outcomes. Repositories document reproducible tests, design decisions and limitations. Native Power BI project metadata is validated; Windows Desktop refresh and PBIX save remain unverified. ResolveIQ's regression set is synthetic, not independent human-language validation.
