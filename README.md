@@ -46,4 +46,6 @@ Investigate multilingual payment complaints using scoped evidence, policy citati
 - **30 Dec 2026 — [SheetSeal](https://github.com/Leelasaivenkat/sheetseal):** offline CSV review and source-bound, literal-text XLSX release; 30 automated tests passed. [Walkthrough](https://github.com/Leelasaivenkat/sheetseal/blob/main/docs/demo.mp4).
 - **31 Dec 2026 — [SiteHandoff](https://github.com/Leelasaivenkat/sitehandoff):** offline static-site release checks and a source-bound review receipt; 51 automated tests passed. [Walkthrough](https://github.com/Leelasaivenkat/sitehandoff/blob/main/docs/demo.mp4).
 
+- **2 Jan 2027 — [GridBrief](https://github.com/Leelasaivenkat/gridbrief):** publication-aware electricity-market research, source provenance and retrospective model comparison; 27 Python tests and six hosted OS/Python checks passed. [Interactive synthetic demo](https://leelasaivenkat.github.io/gridbrief/).
+
 **Portfolio provenance:** Newly developed, AI-assisted case studies using fictional records, not prior employer projects or claims of commercial outcomes. Repositories document reproducible tests, design decisions and limitations. Native Power BI project metadata is validated; Windows Desktop refresh and PBIX save remain unverified. ResolveIQ's regression set is synthetic, not independent human-language validation.
